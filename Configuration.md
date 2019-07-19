@@ -1,4 +1,4 @@
-**_Project in very early state, so if you have any problems - open an issue._**
+**_Project is in very early state, so if you have any problems - open an issue._**
 
 To make merchant, you need to do next: 
 * Create merchant profile
