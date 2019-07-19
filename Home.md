@@ -24,7 +24,7 @@ Mod features can be configured with "merchants.json" file located in ".../config
 
 Navigation
 -----
-[Mod Configuration](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Management)
+[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Configuration)
 
 Technical Information
 -----
