@@ -1,4 +1,6 @@
-To make merchant, you need to do two things: 
+**_Project in very early state, so if you have any problems - open an issue._**
+
+To make merchant, you need to do next: 
 * Create merchant profile
 * Bind profile to entity
 
@@ -7,7 +9,15 @@ file in configuration folder.
 
 ### Merchant Profile Creation
 
-TODO
+Open management menu. Profile creation happens on its default section - "Merchants Profiles Management". All existing data will be synchronized with you on menu open, but you able to force download by pressing "download" button.
+
+Press "create" button. In appeared window enter profile name, it will be displayed in trading menu as title. Profile name can be only 20 symbols long and contain any symbols. Press "confirm" to create profile.
+
+Now click its name, all information should appear on the right. By default all new profiles using Oxygen currency ("gold"). To change currency just right click profile name and choose "Edit Currency" option. To set currency to Oxygen "gold" click "use currency" checkbox. If you want merchant profile use some item, click on it in items list (you need to have required items in your inventory). Press "confirm" to change currency. To save changes you must use "save" option and sync changes with the server.
+
+To add new offer use "New Offer" option, then choose item and type required values - amount and cost. You can enable selling items to merchant by clicking "enable selling" checkbox, also you need to specify selling cost. Press "confirm" to create offer. If you need to edit existing offer, right click offer and choose "Edit" option. After making any changes to merchant profile don't forget to save it.
+
+You can preview trading menu with "open" option, but you need to save changes first. This menu is fully functional.
 
 ### Binding Entity
 
