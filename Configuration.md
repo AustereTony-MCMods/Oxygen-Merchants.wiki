@@ -1,29 +1,30 @@
 **_Project is in very early state, so if you have any problems - open an issue._**
 
-To make merchant, you need to do next: 
-* Create merchant profile
-* Bind profile to entity
+To create a merchant, you need to do two things: create a merchant profile (named set of deals) and bind the profile to the entity.
 
-All configuration available via special menu, type "/merchants management" to open it. Menu available for every operator on server. You can disable menu, just set "allow_ingame_management" to "false" in "merchants.json"
-file in configuration folder.
+Work with traders is carried out in a special menu available to operators. Use the "/oxygens merchants --management" command to access the menu.
 
-### Merchant Profile Creation
+### Profile Creation
 
-Open management menu. Profile creation happens on its default section - "Merchants Profiles Management". All existing data will be synchronized with you on menu open, but you able to force download by pressing "download" button.
+Open the menu and click on the "create" button, enter the profile name in the dialog box. The name will be displayed in the trade menu. The name can be any, its length is limited to 20 characters. Click confirm to continue.
 
-Press "create" button. In appeared window enter profile name, it will be displayed in trading menu as title. Profile name can be only 20 symbols long and contain any symbols. Press "confirm" to create profile.
+A new item with the profile name should appear in the list on the left. Right click on it, you will see the available options. To save and apply changes, you must use the "save" button.
 
-Now click it, all information should appear on the right. By default all new profiles using Oxygen currency ("gold"). To change currency just right click profile name and choose "Edit Currency" option. To set currency to Oxygen "gold" click "use currency" checkbox. If you want merchant profile use some item, click on it in items list (you need to have required items in inventory). Press "confirm" to change currency. To save changes you must use "save" option and sync changes with the server.
+You can change the name of the profile at any time, all changes are synchronized with the players.
 
-To add new offer use "New Offer" option, then choose item and type required values - amount and cost. You can enable selling items to merchant by clicking "enable selling" checkbox, also you need to specify selling cost. Press "confirm" to create offer. If you need to edit existing offer, right click offer and choose "Edit" option. After making any changes to merchant profile don't forget to save it.
+By default, the profile will use digital currency. You can set any item as a currency, just select it in the corresponding dialog box and confirm the changes. To work with items they must be in your inventory.
 
-You can preview trading menu with "open" option, but you need to save changes first. This menu is fully functional.
+When adding a deal, you must select an item, set the quantity and value. In order for the trader to buy the selected item from player, you must use the "enable selling" option and set the selling price.
+
+After saving the changes, you can use the preview of the trading menu for this profile. Press the "open" button, this menu is fully functional.
 
 ### Binding Entity
 
-Any entity creature (animals, hostile mobs, villagers, etc.) can be bound to provide players access to trading menu.
-One merchant profile can be bound to multiple entities.
+In order for players to interact with the trading menu, the profile of the merchant must be linked to an entity.
+Each profile can be bound to an unlimited number of entities.
 
-To bind entity point crosshair on it and open management menu. Then open "Bound Entities Manangement" page (right upper corner, second icon) and press "create" button. You need to specify entity name, "profession" (will be displayed in interaction overlay) and choose merchant profile. After pressing "confirm" you should be able to interact with entity and open trading menu.
+To bind a profile to an entity, aim the sight at the entity and open the control menu. Work with entities is performed in the second section of the menu.
 
-If entity will die, its menu text color will be changed to red. If merchant profile will be removed, all related entities will chahge menu text color to yellow.
+The create button must be active. Click it and specify a name for the entity and optionally “profession”. Select a merchant profile and confirm.
+
+If the entity is destroyed, the record about it will be marked in red. If the merchant’s profile to which the entity is attached is deleted, the record will become orange.
