@@ -1,4 +1,4 @@
-**_Project is in very early state, so if you have any problems - open an issue._**
+**_Project is in early state, so if you have any problems - open an issue._**
 
 To create a merchant, you need to do two things: create a merchant profile (named set of deals) and bind the profile to the entity.
 
@@ -20,7 +20,7 @@ After saving the changes, you can use the preview of the trading menu for this p
 
 ### Binding Entity
 
-In order for players to interact with the trading menu, the profile of the merchant must be linked to an entity.
+In order for players to interact with the trading menu, the merchant profile must be linked to an entity.
 Each profile can be bound to an unlimited number of entities.
 
 To bind a profile to an entity, aim the sight at the entity and open the control menu. Work with entities is performed in the second section of the menu.
