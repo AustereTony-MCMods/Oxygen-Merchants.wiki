@@ -1,3 +1,7 @@
+# Oxygen: Merchants
+
+***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Home-RU)***
+
 The ability to create trading menus with sets of offers for the sale and purchase of items for virtual currency or items. Access to the menu is possible by command or using the Oxygen: Interaction (WIP) module.
 
 **Required on server and client**
