@@ -14,7 +14,7 @@ _Required on server and client_
   
 ### Merchant Profiles
 
-**Information:** [link](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Merchant-Profiles)
+Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Merchant-Profiles)
   
 ### Navigation
 
