@@ -18,4 +18,4 @@ The command allows you to open the specified profile of the merchant ("profile i
 
 _ver. 0.11_ "/oxygenop merchants -open-menu {target} {profile id} {debug flag}"
 
-The command allows you to open the specified profile of the merchant ("profile id") for the specified player ("target"). As a pointer to a player can be used username or selector (players only, excluding @a). To get a merchant profile identifier. Use debug flag "true" to display additional data in the merchant menu.
+The command allows you to open the specified profile of the merchant ("profile id") for the specified player ("target"). As a pointer to a player can be used username or selector (players only, excluding @a). Profile identifier is persistent id specified on profile creation. Use debug flag "true" to display additional data in the merchant menu.
