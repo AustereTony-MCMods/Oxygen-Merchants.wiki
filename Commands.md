@@ -4,9 +4,11 @@ Module commands are registered as arguments to the Core commands: "/oxygenc", "/
 
 ### Server - Operators
 
-_0.10_ **Open the management menu:** "/oxygenop merchants -management"
+**Open the management menu:** 
 
-In the management menu, the creation and configuration of merchants profiles takes place.
+_0.10_ "/oxygenop merchants -management"
+
+_0.11_ Management menu removed
 
 **Open merchant menu:** 
 
